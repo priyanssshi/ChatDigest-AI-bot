@@ -1,4 +1,4 @@
-# 🚀 ChatDigest AI — Turn Chat Chaos into Clarity!
+# 🚀 ChatDigest AI bot — Turn Chat Chaos into Clarity!
 
 <p align="center">
   <b>Stop Scrolling. Start Knowing.</b><br/>
@@ -22,9 +22,9 @@ Students miss assignment deadlines. Employees overlook important meetings. Socie
 
 **What if you could turn all that chaos into clarity in seconds?**
 
-## ✨ Introducing ChatDigest AI
+## ✨ Introducing ChatDigest AI bot
 
-ChatDigest AI is an intelligent WhatsApp assistant that transforms unstructured conversations and documents into concise, actionable summaries using AI.
+ChatDigest AI bot is an intelligent WhatsApp assistant that transforms unstructured conversations and documents into concise, actionable summaries using AI.
 
 Simply forward a message, share a screenshot, upload a PDF, or send a voice note. ChatDigest AI extracts what matters and delivers an organized digest so you can focus on taking action instead of scrolling endlessly.
 
@@ -74,7 +74,7 @@ flowchart TD
 
 Imagine your college group sends 200 messages about an upcoming practical examination.
 
-Instead of reading everything, ChatDigest AI gives you:
+Instead of reading everything, ChatDigest AI bot gives you:
 
 > **📌 TL;DR**
 >
@@ -135,7 +135,7 @@ ChatDigest-AI/
 
 ## 🚀 Getting Started
 
-Want to run ChatDigest AI locally? Follow these steps.
+Want to run ChatDigest AI bot locally? Follow these steps.
 
 ### Prerequisites
 
@@ -232,7 +232,7 @@ ChatDigest AI is designed with a privacy-first approach:
 
 **Transparency matters:** Temporary uploads, AI-provider processing, application logs, and platform-side retention may still apply. Do not claim that all data is automatically deleted or that no data is stored unless your implementation and provider settings guarantee it.
 
-## 🌍 Who Can Use ChatDigest AI?
+## 🌍 Who Can Use ChatDigest AI bot?
 
 🎓 **Students:** Never miss assignment deadlines, practicals, or examination announcements.
 
